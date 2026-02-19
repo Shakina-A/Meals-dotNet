@@ -1,0 +1,27 @@
+<h2>Meal Search</h2>
+
+<input placeholder="Search by Name" [(ngModel)]="name">
+<button (click)="search()">Search</button>
+
+<input placeholder="Category" [(ngModel)]="category">
+<button (click)="filterCategory()">Filter Category</button>
+
+<input placeholder="Area" [(ngModel)]="area">
+<button (click)="filterArea()">Filter Area</button>
+
+<input placeholder="Meal ID" [(ngModel)]="id">
+<button (click)="lookup()">Lookup</button>
+
+<input placeholder="Ingredient" [(ngModel)]="ingredient">
+<button (click)="filterIngredient()">Filter Ingredient</button>
+
+<button (click)="randomMeal()">Random Meal</button>
+
+<hr>
+
+<div *ngFor="let meal of meals">
+  <h3>{{meal.strMeal}}</h3>
+  <img [src]="meal.strMealThumb" width="150">
+  <p>Category: {{meal.strCategory}}</p>
+  <p>Area: {{meal.strArea}}</p>
+</div>

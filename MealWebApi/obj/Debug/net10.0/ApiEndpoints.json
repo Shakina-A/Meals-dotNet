@@ -1,0 +1,122 @@
+[
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Area",
+    "RelativePath": "api/Meal/area",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "area",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Areas",
+    "RelativePath": "api/Meal/areas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Categories",
+    "RelativePath": "api/Meal/categories",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Category",
+    "RelativePath": "api/Meal/category",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "category",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Lookup",
+    "RelativePath": "api/Meal/id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Ingredient",
+    "RelativePath": "api/Meal/ingredient",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ingredient",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Ingredients",
+    "RelativePath": "api/Meal/ingredients",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Random",
+    "RelativePath": "api/Meal/random",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealWebApi.Controllers.MealController",
+    "Method": "Search",
+    "RelativePath": "api/Meal/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
